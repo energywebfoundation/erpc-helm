@@ -16,7 +16,7 @@ initContainer:
 
 kubectl:
   image:
-    repository: bitnami/kubectl
+    repository: bitnamilegacy/kubectl
     pullPolicy: IfNotPresent
     tag: "1.21"
 
